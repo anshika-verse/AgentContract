@@ -1,0 +1,30 @@
+{
+  "proposal_id": "fixture-over-budget",
+  "provider_id": "swiftmark",
+  "provider_label": "SwiftMark Studio",
+  "fictional_demo": true,
+  "binding": false,
+  "currency": "USD",
+  "total_price": 450,
+  "line_items": [
+    { "label": "Express Logo & Compact Brand Kit", "quantity": 1, "unitPrice": 450, "amount": 450 }
+  ],
+  "delivery": { "value": 3, "unit": "calendar_days", "start_rule": "Starts after brief confirmation" },
+  "deliverables": [
+    { "name": "Primary logo", "included": true },
+    { "name": "Color palette", "included": true },
+    { "name": "Typography pairing", "included": true },
+    { "name": "Mini brand guide", "included": true },
+    { "name": "Editable source files", "included": true }
+  ],
+  "commercial_rights": { "included": true, "details": "Full commercial usage rights included." },
+  "source_files": { "included": true, "details": "SVG, PDF, and AI source files included." },
+  "revisions": { "included": 3, "details": "Up to 3 revision rounds." },
+  "exclusions": ["Trademark registration"],
+  "assumptions": ["Feedback within 12 hours."],
+  "clarifications_needed": [],
+  "valid_until": "2027-01-15T00:00:00.000Z",
+  "capability_evidence": [
+    { "capability": "website_create_quote", "source": "swiftmark_provider_catalog_v1" }
+  ]
+}

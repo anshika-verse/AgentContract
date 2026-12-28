@@ -1,0 +1,29 @@
+{
+  "proposal_id": "fixture-source-files-missing",
+  "provider_id": "pixelnest",
+  "provider_label": "PixelNest Independent",
+  "fictional_demo": true,
+  "binding": false,
+  "currency": "USD",
+  "total_price": 320,
+  "line_items": [
+    { "label": "Logo PNG-only Package", "quantity": 1, "unitPrice": 320, "amount": 320 }
+  ],
+  "delivery": { "value": 4, "unit": "calendar_days", "start_rule": "Starts after brief" },
+  "deliverables": [
+    { "name": "Primary logo", "included": true },
+    { "name": "Color palette", "included": true },
+    { "name": "Typography pairing", "included": true },
+    { "name": "Mini brand guide", "included": true },
+    { "name": "Editable source files", "included": false }
+  ],
+  "commercial_rights": { "included": true, "details": "Included." },
+  "source_files": { "included": false, "details": "Flattened PNG exports only." },
+  "revisions": { "included": 2 },
+  "exclusions": ["Editable vector source files"],
+  "assumptions": [],
+  "valid_until": "2027-01-15T00:00:00.000Z",
+  "capability_evidence": [
+    { "capability": "website_create_quote", "source": "pixelnest_provider_catalog_v1" }
+  ]
+}

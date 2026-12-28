@@ -1,0 +1,30 @@
+{
+  "proposal_id": "fixture-math-mismatch",
+  "provider_id": "pixelnest",
+  "provider_label": "PixelNest Independent",
+  "fictional_demo": true,
+  "binding": false,
+  "currency": "USD",
+  "total_price": 350,
+  "line_items": [
+    { "label": "Logo design", "quantity": 1, "unitPrice": 300, "amount": 300 },
+    { "label": "Brand guide add-on", "quantity": 1, "unitPrice": 100, "amount": 100 }
+  ],
+  "delivery": { "value": 5, "unit": "calendar_days", "start_rule": "Starts after brief" },
+  "deliverables": [
+    { "name": "Primary logo", "included": true },
+    { "name": "Color palette", "included": true },
+    { "name": "Typography pairing", "included": true },
+    { "name": "Mini brand guide", "included": true },
+    { "name": "Editable source files", "included": true }
+  ],
+  "commercial_rights": { "included": true, "details": "Included." },
+  "source_files": { "included": true, "details": "Included." },
+  "revisions": { "included": 2 },
+  "exclusions": [],
+  "assumptions": [],
+  "valid_until": "2027-01-15T00:00:00.000Z",
+  "capability_evidence": [
+    { "capability": "website_create_quote", "source": "pixelnest_provider_catalog_v1" }
+  ]
+}

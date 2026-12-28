@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "opencanvas",
+      "front_man": "opencanvas_provider",
+      "aliases": [
+        "opencanvas",
+        "opencanvas_provider"
+      ],
+      "url": "opencanvas"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

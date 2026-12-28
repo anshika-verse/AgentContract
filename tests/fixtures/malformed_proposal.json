@@ -1,0 +1,6 @@
+{
+  "provider_label": "Malformed Vendor Fixture",
+  "total_price": -50,
+  "currency": "usd",
+  "delivery": { "value": 0, "unit": "weeks" }
+}

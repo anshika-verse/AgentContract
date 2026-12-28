@@ -1,0 +1,26 @@
+{
+  "name": "@agentcontract/agentic-handshake-inspector",
+  "version": "0.1.0",
+  "description": "Zero-dependency browser and Node library for inspecting and validating Open Agentic Web manifests and resolved Neuro SAN HOCON network JSON artifacts without executing peer code or handling credentials.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "examples"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  }
+}

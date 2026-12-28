@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Northstar Creative — Fictional Demo Provider (Open Agentic Web)</title>
+    <link rel="agent-manifest" href="./agent-manifest.json" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="hero">
+        <span class="badge">Fictional Demo Provider · Quote-Only</span>
+        <h1>Northstar Creative</h1>
+        <p>Design-led brand agency offering thorough identity and starter web design system packages (fictional demo provider).</p>
+        <p class="highlights">7-day delivery · $390 USD base · Commercial rights & source files included · 4 revisions</p>
+      </header>
+      <section id="catalog" class="card">
+        <h2>Public Service Catalog</h2>
+        <div id="catalog-list">Loading catalog…</div>
+      </section>
+      <section id="policy" class="card">
+        <h2>Quote Policy &amp; Exclusions</h2>
+        <div id="policy-body">Loading policy…</div>
+      </section>
+      <section id="assistant" class="card">
+        <h2>Northstar Creative Agent Network</h2>
+        <p id="assistant-status" role="status">Connecting assistant runtime…</p>
+        <div id="agent-app">
+          <div data-ns-slot="header"></div>
+          <div data-ns-slot="chat"></div>
+          <div data-ns-slot="agents"></div>
+          <div data-ns-slot="settings"></div>
+        </div>
+      </section>
+    </main>
+    <script type="module" src="./site.js"></script>
+  </body>
+</html>

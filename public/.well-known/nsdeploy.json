@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "agentcontract",
+      "front_man": "buyer_coordinator",
+      "aliases": [
+        "agentcontract",
+        "buyer_coordinator"
+      ],
+      "url": "agentcontract"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

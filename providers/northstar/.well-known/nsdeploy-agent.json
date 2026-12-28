@@ -1,0 +1,7 @@
+{
+  "protocol": "nsdeploy-agent-mcp/v1",
+  "network": "northstar",
+  "front_man": "northstar_provider",
+  "available": false,
+  "reason": "Static fictional demo provider bundle."
+}

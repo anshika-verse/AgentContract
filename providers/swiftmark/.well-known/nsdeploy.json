@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "swiftmark",
+      "front_man": "swiftmark_provider",
+      "aliases": [
+        "swiftmark",
+        "swiftmark_provider"
+      ],
+      "url": "swiftmark"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

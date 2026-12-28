@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "pixelnest",
+      "front_man": "pixelnest_provider",
+      "aliases": [
+        "pixelnest",
+        "pixelnest_provider"
+      ],
+      "url": "pixelnest"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

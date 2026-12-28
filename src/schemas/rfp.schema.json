@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agentcontract.local/schemas/rfp.schema.json",
+  "title": "AgentContract RfpRequest (Application-Level Schema)",
+  "description": "Application-level RFP schema for AgentContract. Not a replacement for the Open Agentic Web manifest or .network.json schema.",
+  "type": "object",
+  "required": [
+    "requestText",
+    "category",
+    "currency",
+    "budgetAmount",
+    "deadlineUnit",
+    "requiredDeliverables",
+    "mandatoryTerms",
+    "preferences"
+  ],
+  "properties": {
+    "title": { "type": "string", "maxLength": 120 },
+    "requestText": { "type": "string", "minLength": 1, "maxLength": 2000 },
+    "category": {
+      "type": "string",
+      "enum": [
+        "brand_identity",
+        "web_development",
+        "design",
+        "content",
+        "photography",
+        "consulting",
+        "other"
+      ]
+    },
+    "budgetAmount": { "type": "number", "exclusiveMinimum": 0, "maximum": 1000000 },
+    "currency": {
+      "type": "string",
+      "enum": ["USD", "EUR", "GBP", "INR", "CAD", "AUD"]
+    },
+    "deadlineDays": {
+      "type": ["integer", "null"],
+      "minimum": 1,
+      "maximum": 365
+    },
+    "deadlineUnit": {
+      "type": "string",
+      "enum": ["calendar_days", "business_days"]
+    },
+    "requiredDeliverables": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "mandatoryTerms": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "preferences": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "proposal_id": "fixture-deadline-mismatch",
+  "provider_id": "northstar",
+  "provider_label": "Northstar Creative",
+  "fictional_demo": true,
+  "binding": false,
+  "currency": "USD",
+  "total_price": 390,
+  "line_items": [
+    { "label": "Agency Brand Identity & Guide", "quantity": 1, "unitPrice": 390, "amount": 390 }
+  ],
+  "delivery": { "value": 7, "unit": "calendar_days", "start_rule": "Minimum 7 calendar days" },
+  "deliverables": [
+    { "name": "Primary logo", "included": true },
+    { "name": "Color palette", "included": true },
+    { "name": "Typography pairing", "included": true },
+    { "name": "Mini brand guide", "included": true },
+    { "name": "Editable source files", "included": true }
+  ],
+  "commercial_rights": { "included": true, "details": "Worldwide commercial license included." },
+  "source_files": { "included": true, "details": "Vector source files included." },
+  "revisions": { "included": 4, "details": "Up to 4 revision rounds." },
+  "exclusions": ["Expedited turnaround under 7 calendar days"],
+  "assumptions": ["Two discovery checkpoints."],
+  "clarifications_needed": [],
+  "valid_until": "2027-01-15T00:00:00.000Z",
+  "capability_evidence": [
+    { "capability": "website_create_quote", "source": "northstar_provider_catalog_v1" }
+  ]
+}

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Agentic Handshake Inspector — Vanilla JS Example</title>
+  </head>
+  <body style="font-family: system-ui, sans-serif; max-width: 760px; margin: 40px auto; padding: 0 16px;">
+    <h1>Agentic Handshake Inspector (Vanilla JS)</h1>
+    <p>Inspect any Open Agentic Web site or network URL with zero LLM key and zero peer code execution.</p>
+    <form id="inspect-form" style="display: flex; gap: 8px; margin-bottom: 16px;">
+      <input id="url-input" type="url" required placeholder="https://example.org/my_network" style="flex: 1; padding: 8px;" />
+      <button type="submit" style="padding: 8px 14px;">Inspect</button>
+    </form>
+    <pre id="output" style="background: #f1f5f9; padding: 14px; border-radius: 8px; overflow-x: auto;">Enter a URL and press Inspect.</pre>
+    <script type="module">
+      import { inspectAgentSite, createInspectionReport } from "../dist/index.js";
+
+      const form = document.querySelector("#inspect-form");
+      const input = document.querySelector("#url-input");
+      const out = document.querySelector("#output");
+
+      form.addEventListener("submit", async (e) => {
+        e.preventDefault();
+        out.textContent = "Inspecting…";
+        const result = await inspectAgentSite(input.value, {
+          onBeforeFetch: ({ origin, purpose }) =>
+            window.confirm(`Allow read-only GET to ${origin} to fetch ${purpose}?`),
+        });
+        const report = createInspectionReport(result);
+        out.textContent = `${report.summary}\n\n${report.json}`;
+      });
+    </script>
+  </body>
+</html>

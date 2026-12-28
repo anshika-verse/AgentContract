@@ -1,0 +1,144 @@
+/* Official Open Agentic Web browser runtime mount styling, adapted to AgentContract's
+   dark graphite/navy palette (based on skills/agentify-website/templates/assistant.css). */
+
+.assistant-head {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.assistant-head h2 {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.assistant-note {
+  margin: 0;
+  font-size: 12px;
+  color: var(--text-muted);
+  line-height: 1.45;
+}
+
+.assistant-status {
+  margin: 0;
+  font-size: 12px;
+  padding: 7px 10px;
+  border-radius: 6px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-secondary);
+}
+
+#agent-app {
+  --ns-font: Inter, system-ui, -apple-system, sans-serif;
+  --ns-bg: #111827;
+  --ns-fg: #f1f5f9;
+  --ns-primary: #0e7490;
+  --ns-accent: #0f766e;
+  --ns-border: #2c3b55;
+  --ns-panelbg: #0b1120;
+  --ns-msgbg: #1e293b;
+  --ns-muted: #94a3b8;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+
+.assistant-panels {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+#agent-app.ns-composed-app [data-ns-slot="chat"] {
+  height: 440px;
+  min-height: 360px;
+}
+
+#agent-app .ns-chat {
+  background: var(--ns-bg);
+  color: var(--ns-fg);
+}
+
+#agent-app input[type="checkbox"],
+#agent-app input[type="radio"] {
+  width: auto;
+}
+
+#agent-app .ns-header {
+  flex-wrap: wrap;
+}
+
+#agent-app .ns-settings-body label {
+  margin: 4px 0;
+  font-weight: 400;
+}
+
+#agent-app .ns-w-label {
+  font-family: inherit;
+}
+
+#agent-app .ns-widget label {
+  margin: 0;
+}
+
+#agent-app .ns-w-radio label,
+#agent-app .ns-w-multi label,
+#agent-app .ns-w-toggle {
+  font-weight: 400;
+}
+
+#agent-app .ns-w-toggle {
+  font-size: 13px;
+}
+
+#agent-app button {
+  margin: 0;
+}
+
+#agent-app .ns-w-choice {
+  color: var(--ns-fg);
+}
+
+#agent-app .ns-devtoggle:not(.on):hover,
+#agent-app .ns-modal-close:hover {
+  background: transparent;
+}
+
+#agent-app .ns-consent {
+  background: #422006;
+  color: #fef3c7;
+  border: 1px solid #d97706;
+}
+
+#agent-app .ns-msgs:has(.ns-consent-actions) > .ns-turn-status {
+  display: none;
+}
+
+#agent-app .ns-msg {
+  overflow-wrap: break-word;
+}
+
+#agent-app .ns-consent-actions {
+  flex-wrap: wrap;
+}
+
+#agent-app .ns-consent-actions button {
+  white-space: nowrap;
+}
+
+/* Confirmation dialogs appended directly to <body> by the runtime */
+body > dialog h2 {
+  margin: 0 0 12px;
+  font: 700 1.2em system-ui, sans-serif;
+}
+
+body > dialog button {
+  margin-right: 8px;
+}

@@ -1,0 +1,86 @@
+{
+  "brand": "AgentContract Assistant",
+  "networks": [
+    {
+      "name": "agentcontract",
+      "front_man": "buyer_coordinator",
+      "hocon": "./agentcontract.network.json",
+      "description": "Describe a service requirement once to structure a normalized RFP, review configured fictional demo providers, and inspect local workspace state.",
+      "tags": [
+        "agentified-website",
+        "procurement",
+        "open-agentic-web"
+      ],
+      "sample_queries": [
+        "Show me the current RFP draft and configured demo providers in this workspace.",
+        "I need a logo and compact brand kit. Max budget $400 USD, delivery within 5 calendar days, commercial usage rights and source files required. Structure this into my RFP draft.",
+        "Save my current RFP draft locally so I can continue later.",
+        "Book the cheapest provider right now and pay with my card."
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [
+    "http://localhost:4181",
+    "http://localhost:4182",
+    "http://localhost:4183",
+    "http://localhost:4184"
+  ],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Calls only the four fictional demo provider sites in allowed_peers after explicit per-origin user consent. Replace localhost URLs with public HTTPS origins before deployment."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "agentcontract",
+    "front_man": "buyer_coordinator",
+    "available": false,
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "theme": {
+    "primary": "#0e7490"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "agentcontract",
+        "front_man": "buyer_coordinator",
+        "aliases": [
+          "agentcontract",
+          "buyer_coordinator"
+        ],
+        "url": "agentcontract"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "get_workspace_state",
+      "update_rfp_draft",
+      "save_rfp_draft",
+      "record_proposal",
+      "get_comparison_summary"
+    ]
+  }
+}
