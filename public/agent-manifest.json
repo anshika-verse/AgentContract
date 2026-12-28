@@ -25,15 +25,15 @@
     "byok_router": "https://api.otari.ai/api/v1"
   },
   "allowed_peers": [
-    "http://localhost:4181",
-    "http://localhost:4182",
-    "http://localhost:4183",
-    "http://localhost:4184"
+    "https://swiftmark-provider.vercel.app",
+    "https://pixelnest-provider.vercel.app",
+    "https://northstar-provider.vercel.app",
+    "https://opencanvas-provider.vercel.app"
   ],
   "peer_policy": {
     "mode": "closed",
     "deny_origins": [],
-    "note": "Calls only the four fictional demo provider sites in allowed_peers after explicit per-origin user consent. Replace localhost URLs with public HTTPS origins before deployment."
+    "note": "Calls only the four fictional demo provider sites in allowed_peers after explicit per-origin user consent. Configured for distinct public HTTPS provider origins."
   },
   "agent_mcp": {
     "protocol": "nsdeploy-agent-mcp/v1",

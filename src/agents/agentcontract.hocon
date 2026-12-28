@@ -32,10 +32,10 @@
     # Partner network labels shown on the runtime's consent card (local Phase 3 origins).
     # Replace http://localhost:418x URLs with public HTTPS origins before production deployment.
     "link_labels": {
-        "http://localhost:4181/swiftmark": "SwiftMark Studio (Fictional Demo)",
-        "http://localhost:4182/pixelnest": "PixelNest Independent (Fictional Demo)",
-        "http://localhost:4183/northstar": "Northstar Creative (Fictional Demo)",
-        "http://localhost:4184/opencanvas": "OpenCanvas Collective (Fictional Demo)"
+        "https://swiftmark-provider.vercel.app/swiftmark": "SwiftMark Studio (Fictional Demo)",
+        "https://pixelnest-provider.vercel.app/pixelnest": "PixelNest Independent (Fictional Demo)",
+        "https://northstar-provider.vercel.app/northstar": "Northstar Creative (Fictional Demo)",
+        "https://opencanvas-provider.vercel.app/opencanvas": "OpenCanvas Collective (Fictional Demo)"
     },
 
     "commondefs": {
@@ -186,10 +186,10 @@ How to work:
             "tools": [
                 "website_get_workspace_state",
                 "website_record_proposal",
-                "http://localhost:4181/swiftmark",
-                "http://localhost:4182/pixelnest",
-                "http://localhost:4183/northstar",
-                "http://localhost:4184/opencanvas"
+                "https://swiftmark-provider.vercel.app/swiftmark",
+                "https://pixelnest-provider.vercel.app/pixelnest",
+                "https://northstar-provider.vercel.app/northstar",
+                "https://opencanvas-provider.vercel.app/opencanvas"
             ]
         },
         {
